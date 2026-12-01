@@ -1,7 +1,8 @@
-# glower
-beauty website
-
 # GLOWORA — Luxury Beauty & Cosmetics E-Commerce
+
+## Live site
+
+https://prernaingale501-bit.github.io/glowerora/
 
 ## Quick Start
 Run the app locally with Node.js:
@@ -20,7 +21,3 @@ Vite prints a local URL (usually `http://localhost:5173`). Create a production b
 - **10 Interactive Beauty Studio Tools**: Beauty Finder Quiz, AM/PM Skin Routine Builder, Skin Concern Discovery, Ingredient Explorer, Shade Finder, Bundle Builder, Gift Finder, Product Comparison, Before & After Gallery, and Personalised Picks
 - **Shopping, Checkout & Account**: Cart drawer & page, promo codes (`GLOW20`, `LUXE15`, `WELCOME10`), mock checkout, order tracking simulation, saved addresses, and returns
 - **Admin Console & Vendor Portal**: Analytics charts, product/brand/category/inventory/coupon/banner management, and vendor approval workflows
-=======
-# glower
-beauty website
->>>>>>> origin/main
